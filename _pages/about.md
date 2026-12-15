@@ -57,7 +57,7 @@ See my
 <b>
 <a href="{{ site.resume_path | prepend: '/assets/pdf/' | relative_url }}" target="_blank">full CV</a>
 </b>
-here (updated in November 2026).
+here (updated in December 2026).
 
 <strong>Contact: </strong>
 oswinso [at] mit [dot] edu
